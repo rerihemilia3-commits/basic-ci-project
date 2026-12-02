@@ -5,7 +5,7 @@ fs.mkdirSync("dist", { recursive: true });
 
 fs.writeFileSync(
   "dist/index.html",
-  "<h1>Quality Gate project</h1>"
+ "<h1>Мой сайт автоматически обновляется!</h1>"
 );
 
 console.log("Build completed successfully!");
